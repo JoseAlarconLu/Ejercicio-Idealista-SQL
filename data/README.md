@@ -1,0 +1,1 @@
+Contiene datasets utilizados en el análisis de Idealista (Madrid).
